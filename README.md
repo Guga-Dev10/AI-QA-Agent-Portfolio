@@ -8,7 +8,7 @@ O repositório é dividido em **3 módulos progressivos**, cada um evoluindo as 
 ## 📦 Módulos
 
 ### 01-PrimeirosPassos
-Agente básico de self-healing: roda um script Playwright (`teste_alvo.py`) via terminal e, se ele falhar, lê o erro, reescreve o arquivo e executa de novo até passar.
+Agente básico de self-healing: roda um script Playwright (`teste_Alvo.py`) via terminal e, se ele falhar, lê o erro, reescreve o arquivo e executa de novo até passar. O módulo também traz `teste_Web.py`, um teste Playwright simples (abrir o navegador em modo headless e validar o título), usado como referência.
 
 ### 02-EsquadraoMultimodal
 Evolui o agente com **capacidade multimodal**: além de rodar comandos, ele tira screenshots com Playwright e **envia a imagem para o próprio Gemini analisar**, gera um script de teste E2E (`teste_saucedemo.py`) e dispara testes de carga com **Locust**, consolidando tudo em um relatório único.
